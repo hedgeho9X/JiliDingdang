@@ -3,5 +3,9 @@ __pycache__/
 .pytest_cache/
 web-console/node_modules/
 web-console/.vite/
+.omx/
+.superset/
+server/data/captures/
 server/data/*.db
+server/data/*.db-*
 server/data/*.sqlite3
