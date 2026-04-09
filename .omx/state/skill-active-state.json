@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "active": false,
+  "skill": "autopilot",
+  "keyword": "autopilot",
+  "phase": "completing",
+  "activated_at": "2026-04-09T14:26:05.163Z",
+  "updated_at": "2026-04-09T15:03:17.877Z",
+  "source": "keyword-detector",
+  "input_lock": null
+}

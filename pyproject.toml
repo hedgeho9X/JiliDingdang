@@ -1,0 +1,40 @@
+[project]
+name = "jiligulu-server"
+version = "0.1.0"
+description = "FastAPI main service and debug console for 叽里咕噜"
+requires-python = ">=3.11"
+dependencies = [
+  "aiohttp>=3.13.2",
+  "croniter>=3.0.4",
+  "dashscope>=1.25.2",
+  "fastapi>=0.116.1",
+  "hermes-agent",
+  "numpy>=1.26.4",
+  "opencv-python-headless>=4.10.0.84",
+  "onnxruntime>=1.21.0",
+  "opuslib-next>=1.1.5",
+  "pillow>=11.2.1",
+  "pyserial>=3.5",
+  "pydantic>=2.11.7",
+  "uvicorn>=0.35.0",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.4.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = [
+    "reference_code/hermes-agent",
+]
+
+[tool.uv.sources]
+hermes-agent = { workspace = true }
